@@ -1,0 +1,8 @@
+{
+  "name": "Ice Lava Car - Estética Automotiva",
+  "description": "Landing page de alta conversão para Ice Lava Car com recursos de IA (edição de imagem, vídeo e assistente de voz).",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
